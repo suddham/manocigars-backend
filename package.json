@@ -1,0 +1,31 @@
+{
+  "name": "manocigar-backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/suddham/manocigars-backend#readme",
+  "bugs": {
+    "url": "https://github.com/suddham/manocigars-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/suddham/manocigars-backend.git"
+  },
+  "license": "ISC",
+  "author": "Suddha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development node index.js",
+    "start": "NODE_ENV=production node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4"
+  }
+}
